@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siva Games - Block Dodger</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="loading-screen">
+        <h1 class="glow">SIVA GAMES</h1>
+        <div class="loader"></div>
+    </div>
+
+    <div id="game-container" style="display: none;">
+        <div id="ui-layer">
+            <div>Score: <span id="current-score">0</span></div>
+            <div>High Score: <span id="high-score">0</span></div>
+        </div>
+        <canvas id="gameCanvas"></canvas>
+        <div id="menu">
+            <h1 id="menu-title">BLOCK DODGER</h1>
+            <p id="final-stats"></p>
+            <button id="start-btn">START GAME</button>
+        </div>
+    </div>
+
+    <audio id="bg-music" loop>
+        <source src="bg-music.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
